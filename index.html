@@ -1,0 +1,1189 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Le Délice Restaurant</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <a class="navbar-brand fw-bold" href="#accueil">
+            <i class="bi bi-cup-hot-fill"></i>
+            LE DÉLICE
+        </a>
+
+        <!-- BOUTON MOBILE -->
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarRestaurant"
+                aria-controls="navbarRestaurant"
+                aria-expanded="false"
+                aria-label="Ouvrir le menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- LIENS DE NAVIGATION -->
+        <div class="collapse navbar-collapse"
+             id="navbarRestaurant">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#accueil">
+                        Accueil
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#apropos">
+                        À propos
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#menu-plats">
+                        Notre menu
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">
+                        Services
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#galerie">Galerie</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+                <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                    <a href="#reservation"
+                       class="btn btn-warning fw-bold">
+                        Réserver une table
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- SECTION HERO -->
+<section class="hero-section" id="accueil">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+
+        <div class="row">
+
+            <div class="col-lg-8 col-md-10">
+
+                <span class="hero-subtitle">
+                    BIENVENUE AU DÉLICE RESTAURANT
+                </span>
+
+                <h1>
+                    Découvrez le plaisir
+                    <span>de bien manger.</span>
+                </h1>
+
+                <p>
+                    Savourez des plats délicieux préparés
+                    avec passion. Une expérience culinaire
+                    exceptionnelle vous attend.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu-plats"
+                       class="btn btn-warning btn-lg">
+                        Découvrir notre menu
+                    </a>
+
+                    <a href="#reservation"
+                       class="btn btn-outline-light btn-lg">
+                        Réserver une table
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION A PROPOS -->
+
+<section class="about-section py-5 reveal" id="apropos">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <!-- IMAGE -->
+
+            <div class="col-lg-6">
+
+                <div class="about-image">
+
+                    <img
+                        src="images/4.jpg"
+                        alt="Restaurant Le Délice"
+                        class="img-fluid rounded-4 shadow"
+                    >
+
+                </div>
+
+            </div>
+
+            <!-- TEXTE -->
+
+            <div class="col-lg-6">
+
+                <div class="about-content">
+
+                    <span class="section-subtitle">
+                        NOTRE HISTOIRE
+                    </span>
+
+                    <h2 class="section-title">
+                        Une passion pour la
+                        <span>bonne cuisine</span>
+                    </h2>
+
+                    <p>
+                        Bienvenue au Délice Restaurant,
+                        un espace où la gastronomie
+                        rencontre la convivialité.
+                    </p>
+
+                    <p>
+                        Notre mission est de vous offrir
+                        des repas savoureux, préparés
+                        avec des ingrédients de qualité
+                        et beaucoup de passion.
+                    </p>
+
+                    <div class="about-features">
+
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            Des ingrédients frais
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            Des plats préparés avec passion
+                        </div>
+
+                        <div class="feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            Un service de qualité
+                        </div>
+
+                    </div>
+
+                    <a href="#menu-plats"
+                       class="btn btn-warning mt-4">
+                        Découvrir nos plats
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION NOTRE MENU -->
+
+<section class="menu-section py-5 reveal" id="menu-plats">
+
+    <div class="container">
+
+        <!-- TITRE -->
+
+        <div class="text-center mb-5">
+
+            <span class="section-subtitle">
+                NOS SPÉCIALITÉS
+            </span>
+
+            <h2 class="section-title">
+                Découvrez notre <span>menu</span>
+            </h2>
+
+            <p class="text-muted">
+                Des plats délicieux préparés avec passion
+                pour satisfaire toutes vos envies.
+            </p>
+
+        </div>
+
+        <!-- CATEGORIES -->
+
+        <div class="menu-categories d-flex justify-content-center flex-wrap gap-2 mb-5">
+
+            <button class="btn btn-warning active"
+                    data-category="all">
+                Tous les plats
+            </button>
+
+            <button class="btn btn-outline-dark"
+                    data-category="africain">
+                Plats africains
+            </button>
+
+            <button class="btn btn-outline-dark"
+                    data-category="grillade">
+                Grillades
+            </button>
+
+            <button class="btn btn-outline-dark"
+                    data-category="boisson">
+                Boissons
+            </button>
+
+        </div>
+
+        <!-- CARTES DES PLATS -->
+
+        <div class="row g-4" id="menu-container">
+
+            <!-- PLAT 1 -->
+
+            <div class="col-md-6 col-lg-4 menu-item"
+                 data-category="africain">
+
+                <div class="card food-card h-100">
+
+                    <img src="images/2.jpg"
+                         class="card-img-top"
+                         alt="Riz au poulet">
+
+                    <div class="card-body">
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="card-title">
+                                Riz au poulet
+                            </h5>
+
+                            <span class="badge bg-warning text-dark">
+                                Populaire
+                            </span>
+
+                        </div>
+
+                        <p class="card-text text-muted">
+                            Riz accompagné de poulet et de légumes.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="food-price">
+                                2 500 F
+                            </h5>
+
+                            <a href="#contact"
+                               class="btn btn-dark">
+                                Commander
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PLAT 2 -->
+
+            <div class="col-md-6 col-lg-4 menu-item"
+                 data-category="grillade">
+
+                <div class="card food-card h-100">
+
+                    <img src="images/4.jpg"
+                         class="card-img-top"
+                         alt="Poulet braisé">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Poulet braisé
+                        </h5>
+
+                        <p class="card-text text-muted">
+                            Poulet grillé accompagné de ses garnitures.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="food-price">
+                                4 000 F
+                            </h5>
+
+                            <a href="#contact" class="btn btn-dark">
+                                Commander
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PLAT 3 -->
+
+            <div class="col-md-6 col-lg-4 menu-item"
+                 data-category="africain">
+
+                <div class="card food-card h-100">
+
+                    <img src="images/5.jpg"
+                         class="card-img-top"
+                         alt="Riz sauce">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Riz sauce
+                        </h5>
+
+                        <p class="card-text text-muted">
+                            Riz accompagné d'une délicieuse sauce.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="food-price">
+                                2 000 F
+                            </h5>
+
+                            <a href="#contact" class="btn btn-dark">
+                                Commander
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PLAT 4 -->
+
+            <div class="col-md-6 col-lg-4 menu-item"
+                 data-category="grillade">
+
+                <div class="card food-card h-100">
+
+                    <img src="images/7.jpg"
+                         class="card-img-top"
+                         alt="Poisson braisé">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Poisson braisé
+                        </h5>
+
+                        <p class="card-text text-muted">
+                            Poisson grillé avec des légumes frais.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="food-price">
+                                3 500 F
+                            </h5>
+
+                            <a href="#contact" class="btn btn-dark">
+                                Commander
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PLAT 5 -->
+
+            <div class="col-md-6 col-lg-4 menu-item"
+                 data-category="boisson">
+
+                <div class="card food-card h-100">
+
+                    <img src="images/6.jpg"
+                         class="card-img-top"
+                         alt="Jus naturel">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Jus naturel
+                        </h5>
+
+                        <p class="card-text text-muted">
+                            Jus frais préparé à base de fruits.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="food-price">
+                                1 000 F
+                            </h5>
+
+                            <a href="#contact" class="btn btn-dark">
+                                Commander
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PLAT 6 -->
+
+            <div class="col-md-6 col-lg-4 menu-item"
+                 data-category="africain">
+
+                <div class="card food-card h-100">
+
+                    <img src="images/4.jpg"
+                         class="card-img-top"
+                         alt="Tchep">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Tchep
+                        </h5>
+
+                        <p class="card-text text-muted">
+                            Riz cuisiné avec légumes et poisson.
+                        </p>
+
+                        <div class="d-flex justify-content-between align-items-center">
+
+                            <h5 class="food-price">
+                                2 500 F
+                            </h5>
+
+                            <a href="#contact" class="btn btn-dark">
+                                Commander
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION NOS SERVICES -->
+<section class="services-section py-5 reveal" id="services">
+    <div class="container">
+
+        <!-- Titre de la section -->
+        <div class="text-center mb-5">
+            <span class="section-subtitle">CE QUE NOUS PROPOSONS</span>
+
+            <h2 class="section-title">
+                Nos <span>services</span>
+            </h2>
+
+            <p class="text-muted">
+                Nous mettons tout en œuvre pour vous offrir
+                une expérience agréable et savoureuse.
+            </p>
+        </div>
+
+        <!-- Les cartes des services -->
+        <div class="row g-4">
+
+            <!-- Service 1 -->
+            <div class="col-sm-6 col-lg-3">
+                <div class="service-card text-center h-100">
+                    <div class="service-icon">
+                        <i class="bi bi-shop"></i>
+                    </div>
+
+                    <h5>Restauration sur place</h5>
+
+                    <p>
+                        Profitez d'un cadre agréable et convivial
+                        pour déguster nos délicieux repas.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-sm-6 col-lg-3">
+                <div class="service-card text-center h-100">
+                    <div class="service-icon">
+                        <i class="bi bi-truck"></i>
+                    </div>
+
+                    <h5>Livraison à domicile</h5>
+
+                    <p>
+                        Commandez vos plats préférés et recevez-les
+                        directement chez vous.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-sm-6 col-lg-3">
+                <div class="service-card text-center h-100">
+                    <div class="service-icon">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+
+                    <h5>Réservation de table</h5>
+
+                    <p>
+                        Réservez votre table à l'avance pour
+                        profiter pleinement de votre visite.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-sm-6 col-lg-3">
+                <div class="service-card text-center h-100">
+                    <div class="service-icon">
+                        <i class="bi bi-people"></i>
+                    </div>
+
+                    <h5>Événements</h5>
+
+                    <p>
+                        Nous vous accompagnons dans l'organisation
+                        de vos anniversaires et cérémonies.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SECTION GALERIE -->
+<section class="gallery-section py-5 reveal" id="galerie">
+
+    <div class="container">
+
+        <!-- Titre -->
+        <div class="text-center mb-5">
+
+            <span class="section-subtitle">
+                NOS PLUS BELLES IMAGES
+            </span>
+
+            <h2 class="section-title">
+                Notre <span>galerie</span>
+            </h2>
+
+            <p class="text-muted">
+                Découvrez en images notre univers culinaire.
+            </p>
+
+        </div>
+
+        <!-- Grille des images -->
+        <div class="row g-4">
+
+            <!-- Image 1 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="gallery-item">
+                    <img src="images/2.jpg"
+                         alt="Plat de riz au poulet"
+                         class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Image 2 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="gallery-item">
+                    <img src="images/5.jpg"
+                         alt="Poulet braisé"
+                         class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Image 3 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="gallery-item">
+                    <img src="images/7.jpg"
+                         alt="Poisson braisé"
+                         class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Image 4 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="gallery-item">
+                    <img src="images/7.jpg"
+                         alt="Boissons naturelles"
+                         class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Image 5 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="gallery-item">
+                    <img src="images/6.jpg"
+                         alt="Intérieur du restaurant"
+                         class="img-fluid">
+                </div>
+            </div>
+
+            <!-- Image 6 -->
+            <div class="col-sm-6 col-lg-4">
+                <div class="gallery-item">
+                    <img src="images/4.jpg"
+                         alt="Spécialité du restaurant"
+                         class="img-fluid">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION RESERVATION -->
+<section class="reservation-section py-5" id="reservation">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="section-subtitle">RÉSERVEZ VOTRE PLACE</span>
+
+            <h2 class="section-title">
+                Réservez une <span>table</span>
+            </h2>
+
+            <p class="text-muted">
+                Remplissez le formulaire pour réserver votre table
+                en quelques instants.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="reservation-form">
+
+                    <form id="reservationForm">
+
+                        <div class="row g-3">
+
+                            <!-- Nom -->
+                            <div class="col-md-6">
+                                <label for="nom" class="form-label">
+                                    Nom et prénom
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="nom"
+                                       placeholder="Votre nom complet"
+                                       required>
+                            </div>
+
+                            <!-- Téléphone -->
+                            <div class="col-md-6">
+                                <label for="telephone" class="form-label">
+                                    Téléphone
+                                </label>
+
+                                <input type="tel"
+                                       class="form-control"
+                                       id="telephone"
+                                       placeholder="Ex : 70 00 00 00"
+                                       required>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">
+                                    Adresse e-mail
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="email"
+                                       placeholder="exemple@gmail.com">
+                            </div>
+
+                            <!-- Nombre de personnes -->
+                            <div class="col-md-6">
+                                <label for="personnes" class="form-label">
+                                    Nombre de personnes
+                                </label>
+
+                                <select class="form-select"
+                                        id="personnes"
+                                        required>
+
+                                    <option value="">Choisir</option>
+                                    <option value="1">1 personne</option>
+                                    <option value="2">2 personnes</option>
+                                    <option value="3">3 personnes</option>
+                                    <option value="4">4 personnes</option>
+                                    <option value="5">5 personnes</option>
+                                    <option value="6">6 personnes</option>
+                                    <option value="7">7 personnes</option>
+                                    <option value="8">8 personnes ou plus</option>
+
+                                </select>
+                            </div>
+
+                            <!-- Date -->
+                            <div class="col-md-6">
+                                <label for="date" class="form-label">
+                                    Date de réservation
+                                </label>
+
+                                <input type="date"
+                                       class="form-control"
+                                       id="date"
+                                       required>
+                            </div>
+
+                            <!-- Heure -->
+                            <div class="col-md-6">
+                                <label for="heure" class="form-label">
+                                    Heure
+                                </label>
+
+                                <input type="time"
+                                       class="form-control"
+                                       id="heure"
+                                       required>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="col-12">
+                                <label for="message" class="form-label">
+                                    Message complémentaire
+                                </label>
+
+                                <textarea class="form-control"
+                                          id="message"
+                                          rows="4"
+                                          placeholder="Votre demande particulière..."></textarea>
+                            </div>
+
+                            <!-- Bouton -->
+                            <div class="col-12 text-center mt-4">
+
+                                <button type="submit"
+                                        class="btn btn-warning btn-lg">
+                                    <i class="bi bi-calendar-check"></i>
+                                    Confirmer la réservation
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                    <!-- Message de confirmation -->
+                    <div id="reservationMessage"
+                         class="alert alert-success mt-4 d-none">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SECTION CONTACT -->
+<section class="contact-section py-5" id="contact">
+
+    <div class="container">
+
+        <!-- Titre -->
+        <div class="text-center mb-5">
+            <span class="section-subtitle">RESTONS EN CONTACT</span>
+
+            <h2 class="section-title">
+                Contactez-<span>nous</span>
+            </h2>
+
+            <p class="text-muted">
+                Une question ou une demande particulière ?
+                Nous sommes à votre écoute.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Informations du restaurant -->
+            <div class="col-lg-5">
+
+                <div class="contact-info">
+
+                    <h4>Nos coordonnées</h4>
+
+                    <p class="text-muted mb-4">
+                        Retrouvez-nous ou contactez-nous
+                        pour toute information.
+                    </p>
+
+                    <!-- Adresse -->
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+
+                        <div>
+                            <h6>Notre adresse</h6>
+                            <p>Votre adresse, Ouagadougou</p>
+                        </div>
+                    </div>
+
+                    <!-- Téléphone -->
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone-fill"></i>
+                        </div>
+
+                        <div>
+                            <h6>Téléphone</h6>
+                            <p>+226 XX XX XX XX</p>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope-fill"></i>
+                        </div>
+
+                        <div>
+                            <h6>Email</h6>
+                            <p>contact@ledelice.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Horaires -->
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="bi bi-clock-fill"></i>
+                        </div>
+
+                        <div>
+                            <h6>Horaires d'ouverture</h6>
+                            <p>Lundi - Dimanche : 08h00 - 22h00</p>
+                        </div>
+                    </div>
+
+                    <!-- Réseaux sociaux -->
+                    <div class="social-links mt-4">
+                        <h6>Suivez-nous</h6>
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Formulaire de contact -->
+            <div class="col-lg-7">
+
+                <div class="contact-form">
+
+                    <h4>Envoyez-nous un message</h4>
+
+                    <form id="contactForm">
+
+                        <div class="mb-3">
+                            <label for="contactNom" class="form-label">
+                                Votre nom
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="contactNom"
+                                   placeholder="Votre nom complet"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contactEmail" class="form-label">
+                                Votre adresse e-mail
+                            </label>
+
+                            <input type="email"
+                                   class="form-control"
+                                   id="contactEmail"
+                                   placeholder="exemple@gmail.com"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contactSujet" class="form-label">
+                                Sujet
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   id="contactSujet"
+                                   placeholder="Sujet de votre message"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contactTexte" class="form-label">
+                                Votre message
+                            </label>
+
+                            <textarea class="form-control"
+                                      id="contactTexte"
+                                      rows="5"
+                                      placeholder="Écrivez votre message..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-warning">
+                            Envoyer le message
+                            <i class="bi bi-send-fill ms-2"></i>
+                        </button>
+
+                    </form>
+
+                    <div id="contactMessage"
+                         class="alert alert-success mt-3 d-none">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Colonne 1 : Présentation -->
+            <div class="col-lg-4 col-md-6">
+
+                <a href="#accueil" class="footer-logo">
+                    <i class="bi bi-cup-hot-fill"></i>
+                    LE DÉLICE
+                </a>
+
+                <p class="footer-description">
+                    Bienvenue au Délice Restaurant.
+                    Découvrez une cuisine savoureuse,
+                    préparée avec passion pour vous offrir
+                    une expérience inoubliable.
+                </p>
+
+                <div class="footer-socials">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Colonne 2 : Navigation -->
+            <div class="col-lg-4 col-md-6">
+
+                <h5>Liens rapides</h5>
+
+                <ul class="footer-links">
+
+                    <li><a href="#accueil">Accueil</a></li>
+
+                    <li><a href="#apropos">À propos</a></li>
+
+                    <li><a href="#menu-plats">Notre menu</a></li>
+
+                    <li><a href="#services">Nos services</a></li>
+
+                    <li><a href="#galerie">Galerie</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Colonne 3 : Coordonnées -->
+            <div class="col-lg-4 col-md-12">
+
+                <h5>Nos coordonnées</h5>
+
+                <ul class="footer-contact">
+
+                    <li>
+                        <i class="bi bi-geo-alt-fill"></i>
+                        Votre adresse, Ouagadougou
+                    </li>
+
+                    <li>
+                        <i class="bi bi-telephone-fill"></i>
+                        +226 XX XX XX XX
+                    </li>
+
+                    <li>
+                        <i class="bi bi-envelope-fill"></i>
+                        contact@ledelice.com
+                    </li>
+
+                    <li>
+                        <i class="bi bi-clock-fill"></i>
+                        Tous les jours : 08h - 22h
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 Le Délice Restaurant.
+                Tous droits réservés.
+            </p>
+
+            <a href="#accueil">
+                Retour en haut
+                <i class="bi bi-arrow-up-circle-fill"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+
+<!-- BOUTON RETOUR EN HAUT -->
+<button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
